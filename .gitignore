@@ -1,0 +1,16 @@
+# local configuration (your folders)
+paths.json
+# outputs, if the output root is this folder
+runs/
+reports/
+cache/
+data/
+paper/
+*.pt
+*.log
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# OS
+.DS_Store

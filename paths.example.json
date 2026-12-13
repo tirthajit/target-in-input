@@ -1,0 +1,10 @@
+{
+  "data_root": "/path/to/your/datasets",
+  "out_root": "/path/to/a/big/drive/tfpp2d",
+  "dataset_dirs": {
+    "cifar10": "cifar",
+    "cifar100": "cifar",
+    "medmnist": "medmnist",
+    "tinyimagenet": "tinyimagenet"
+  }
+}

@@ -1,0 +1,8 @@
+# Install PyTorch for your hardware first (CUDA or ROCm build): https://pytorch.org/get-started/locally/
+torch>=2.0
+torchvision
+pillow       # decodes Tiny ImageNet (torchvision already needs it)
+numpy
+matplotlib
+scipy        # optional: exact t quantiles (a table is used without it)
+medmnist>=3.0   # OrganAMNIST and OCTMNIST at 64 x 64 (MedMNIST+); not needed for CIFAR-only runs
